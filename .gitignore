@@ -1,0 +1,58 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
+*.log
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Environment files
+.env
+.env.*
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Helm
+charts/**/charts/
+charts/**/Chart.lock
+
+# Kustomize
+**/kustomization.yaml.bak
+
+# Kubernetes secrets and config
+**/secrets/
+**/secret.yaml
+**/secret.yml
+**/*secret*.yaml
+**/*secret*.yml
+**/*secrets*.yaml
+**/*secrets*.yml
+
+# Generated manifests
+**/rendered/
+**/generated/
+**/manifests/*.yaml
+**/manifests/*.yml
+
+# Build artifacts
+bin/
+dist/
+build/
+
+# Local kube config
+.kube/
+
+# Logs
+logs/
+*.log
